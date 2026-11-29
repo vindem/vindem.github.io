@@ -7,6 +7,8 @@ permalink: /awards/
 ---
 # Grants, Awards and Honors
 * * *
+* **Honorary Member**, Association of Former Students of Liceo Classico Pietro Giannone, Caserta, in recognition of professional achievements. (2026)
+
 * **Okinawa Institute of Science and Technology (OIST) — Visiting Scholar** *OIST Visiting Program · 2027* - Selected as a **Visiting Scholar** through the OIST Visiting Program for a research visit in Computer Science from **25 March to 22 June 2027**. The programme supports international researchers in pursuing independent research and developing interdisciplinary collaborations at OIST. [OIST Visiting Program — Visitor Listing](https://www.oist.jp/visiting-program/visitors-list)
 
 

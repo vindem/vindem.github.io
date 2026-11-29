@@ -7,11 +7,10 @@ author: Vincenzo De Maio
 tags: awards
 ---
 
-# A Recognition, a Journey, and a Debt of Gratitude
-
-![Receiving honorary membership of the Association of Former Students](assets/img/honorary-membership.jpg)
-
-*Receiving honorary membership of the Association of Former Students of Liceo Classico Pietro Giannone, Caserta, 2026.*
+<figure>
+<a href="/assets/img/behemoth.jpg"><img src="/assets/img/honorary-membership.jpeg" width="150" height="auto"></a>
+<figcaption>Receiving honorary membership of the Association of Former Students of Liceo Classico Pietro Giannone, Caserta, 2026.</figcaption>
+</figure>
 
 ---
 
@@ -21,9 +20,9 @@ tags: awards
 >
 > *"I realise, Lucilius, that I am not merely improving, but being transformed."*
 
-I am deeply honoured to have been appointed **Honorary Member of the Association of Former Students of Liceo Classico Pietro Giannone**, in recognition of my professional achievements.
+I am honoured to have been appointed **Honorary Member of the Association of Former Students of Liceo Classico Pietro Giannone**, in recognition of my professional achievements.
 
-I receive this recognition with particular pleasure, not only because of what it represents professionally, but also because of where it comes from. It brings me back to the years spent at the Liceo Classico, where my intellectual journey began and where I first encountered the enduring value of humanistic education.
+I receive this recognition with particular pleasure, not only because of what it represents professionally, but also because of where it comes from. It brings me back to the years spent at the Liceo Classico Pietro Giannone, where my intellectual journey began and where I first encountered the enduring value of humanistic education.
 
 Yet this occasion is also an opportunity to acknowledge something that professional achievements and academic credentials rarely capture: the people who helped make them possible.
 
@@ -39,7 +38,7 @@ This recognition therefore belongs, in part, to them.
 
 Because, in the end, we do not build our journeys entirely on our own. Sometimes, they begin with someone who simply chooses to believe in us.
 
-**To Professor Basile and Professor Palladino: with gratitude, respect, and affection.**
+**To Patrizia Basile and Annamaria Palladino: with gratitude, respect, and affection.**
 
 
 
