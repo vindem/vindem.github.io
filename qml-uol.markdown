@@ -7,7 +7,7 @@ permalink: /teaching/qml-uol/
 ---
 # Quantum Machine Learning
 
-**CO7263 | MSc elective | University of Leicester | Semester 2, 2026/27**
+**CO7263** | **MSc elective** | **University of Leicester** | **Semester 2, 2026/27**
 
 Quantum Machine Learning explores what happens when methods from quantum computing are applied to problems in machine learning and data analysis.
 
