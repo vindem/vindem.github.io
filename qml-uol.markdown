@@ -6,226 +6,247 @@ layout: default
 permalink: /teaching/qml-uol/
 ---
 # Quantum Machine Learning
+### CO7263 | University of Leicester
 
-**CO7263** | **MSc elective** | **University of Leicester** | **Semester 2, 2026/27**
+**Can quantum computers really learn better than classical computers?**
 
-Quantum Machine Learning explores what happens when methods from quantum computing are applied to problems in machine learning and data analysis.
+That is one of the central questions we will investigate in this module. Quantum Machine Learning (QML) explores what happens when methods from quantum computing are applied to machine learning and data analysis.
+We will start with the mathematical foundations of quantum computing and progressively explore quantum kernels, variational quantum circuits, quantum neural networks, learning theory, benchmarking, and hybrid quantum-classical systems.
 
-The module introduces quantum computing from first principles before examining quantum kernel methods, variational quantum circuits, quantum neural networks, learning theory, benchmarking, and hybrid quantum-classical systems. The emphasis is not simply on implementing quantum models, but on understanding what they can represent, how they should be evaluated, and what evidence would be required to establish a meaningful advantage over classical methods.
+But this module is not just about implementing quantum algorithms. It is about understanding **how they work, what they can achieve, where they fail, and what evidence we would need before claiming that quantum computing offers a genuine advantage.**
 
-The module is worth **15 credits** and is coordinated by **Dr Vincenzo De Maio**. Teaching includes **20 lectures, 10 tutorials, and 10 computer classes**, complemented by guided independent study and assessment activities.
+You will learn to approach QML not simply as a programmer, but as a computer scientist.
 
+## A slightly different kind of module
+
+Let's put this down bluntly. You can already ask ChatGPT or Copilot to explain quantum computing. You can find excellent YouTube tutorials, textbooks, and ready-made implementations of quantum algorithms. So why attend a lecture?
+
+Because **getting an answer is not the same as understanding it**.
+
+In CO7263, lectures will not always consist of me explaining concepts while you take notes. Instead, you may be asked to:
+
+- Predict what a quantum circuit will do before running it.
+- Work through a mathematical derivation and explain why it works.
+- Identify errors in a convincing but incorrect explanation.
+- Challenge a claim made by a research paper or a generative AI system.
+- Compare competing algorithms and decide what constitutes a fair experiment.
+- Investigate why a quantum model performs worse than a classical one.
+- Defend a scientific conclusion using mathematics and experimental evidence.
+
+Our approach can be summarised as: **Predict → Derive → Test → Challenge**
+
+This does not mean abandoning traditional teaching. Mathematical explanations, formal derivations and worked examples remain central to the module. It means using them to answer questions, solve problems and investigate ideas rather than simply memorising results.
+
+### This module might surprise you if…
+
+- **You expect every lecture to be a monologue.** Sometimes I will ask questions instead of immediately providing answers.
+- **You think getting the correct answer is all that matters.** I will often be more interested in how you obtained it.
+- **You believe quantum computers must be better because "it says quantum".** We will spend quite some time questioning that assumption.
+- **You trust an explanation because it sounds convincing.** Especially when it comes from generative AI.
+- **You think mathematics is something to memorise.** We will use it to understand, predict and explain quantum behaviour.
+- **You expect every experiment to work.** Failed experiments and unexpected results can be extremely informative.
+- **You think scientific disagreement is a problem.** Respectfully challenging assumptions and conclusions is part of doing science.
+
+**None of this means you must enjoy speaking in front of others or participating in every activity.**
+
+There will be opportunities to think individually, write down answers, work with a partner, or contribute to group discussions. Different students participate and learn in different ways, and that is perfectly fine.
+What matters is your willingness to engage with the ideas, develop your understanding and question what you are told.
+
+**You do not have to agree with me. In fact, I would be delighted if you could demonstrate mathematically that I am wrong.**
 
 ## Who is this module for?
 
-The module is intended for MSc students in Computer Science, Artificial Intelligence, Data Science, and related disciplines who are interested in emerging computational technologies.
+CO7263 is intended for MSc students in Computer Science, Artificial Intelligence, Data Science and related disciplines who are interested in emerging computational technologies. **No previous knowledge of quantum computing or quantum mechanics is assumed**. We will introduce quantum computing from first principles, including a review of the mathematical foundations.
 
-**No previous knowledge of quantum computing or quantum mechanics is assumed.** Quantum-computing concepts are introduced from first principles, and the module includes a review of the relevant mathematical foundations.
-
-Students should nevertheless be comfortable with:
+However, students should be comfortable with:
 
 - Python programming
 - Basic linear algebra
 - Elementary probability
 - Fundamental machine-learning concepts
 
-Students are expected to revise mathematical material with which they are unfamiliar and to engage actively with the practical exercises and recommended readings.
+This is a postgraduate module. You will be expected to revise unfamiliar mathematical material, attempt exercises independently and engage with the recommended readings.
 
+**You do not need to arrive knowing quantum computing. You do need to be willing to learn the mathematics behind it.**
 
 ## What will you learn?
 
-By the end of the module, students should be able to:
+By the end of the module, you should be able to:
 
-- Explain the foundations of quantum computing relevant to machine learning.
-- Implement and evaluate quantum machine-learning methods.
-- Compare quantum models with appropriate classical baselines.
-- Analyse QML methods using concepts from learning theory.
-- Design a hybrid quantum-classical machine-learning pipeline.
-- Critically assess claims of performance improvement or quantum advantage.
+1. Explain the mathematical and computational foundations of quantum computing relevant to machine learning.
+2. Implement quantum machine-learning algorithms using Python and PennyLane.
+3. Understand quantum kernels, variational circuits and quantum neural networks.
+4. Analyse QML methods using concepts from statistical learning theory.
+5. Design hybrid quantum-classical machine-learning pipelines.
+6. Compare quantum models against appropriate classical baselines.
+7. Critically evaluate experimental results and claims of quantum advantage.
 
+## How is the module organised?
+
+CO7263 is a 15-credit postgraduate module coordinated by Dr Vincenzo De Maio.
+
+Teaching includes:
+
+| Activity | Sessions |
+|---|---:|
+| Lectures | 20 |
+| Tutorials | 10 |
+| Computer practical classes | 10 |
+
+The module also includes guided independent study.
+
+### Lectures: Understand and question
+
+Lectures introduce concepts, mathematical foundations, algorithms and scientific questions. They combine explanations and derivations with predictions, discussions, worked examples and occasional live demonstrations.
+
+### Tutorials: Practise and explain
+
+Tutorials focus on mathematical reasoning, problem-solving and critical analysis. You will work through exercises individually or collaboratively, developing the ability to explain each step rather than simply produce an answer.
+
+### Practical classes: Implement and experiment
+
+Computer practicals use Python, Jupyter and PennyLane to implement quantum algorithms and investigate their behaviour. You will build circuits, debug implementations, compare experimental results with theoretical predictions and evaluate QML models.
+
+The exact scheduling of teaching sessions follows the University timetable.
 
 ## Indicative lecture programme
 
-The module includes **20 lectures**, supported by tutorials and hands-on computer laboratories.
+The programme progresses from quantum-computing foundations to QML methods, learning theory and experimental evaluation.
 
-### Foundations
+### Part I: Foundations
 
-1. **Introduction to Quantum Machine Learning**  
-   What QML is, classical and quantum data, the current research landscape, and what we mean by quantum advantage.
+| Lecture | Topic |
+|---|---|
+| 1 | Introduction to Quantum Machine Learning |
+| 2 | From Classical to Quantum Information |
+| 3 | Complex Vector Spaces |
+| 4 | Operators and Tensor Products |
+| 5 | Qubits, Gates and Measurement |
+| 6 | Multi-Qubit Systems and Entanglement |
+| 7 | Quantum Interference and Search |
+| 8 | Quantum Algorithms for Data Analysis |
 
-2. **From Classical to Quantum Information**  
-   Classical and quantum information, qubits, amplitudes, measurement, interference, and the motivation for the mathematical formalism used in quantum computing.
+We begin with complex numbers, linear algebra, quantum states, measurement, quantum gates and entanglement.
 
-3. **Complex Vector Spaces**  
-   Complex numbers, state vectors, inner products, normalisation, orthogonality, and Dirac notation.
+We then introduce fundamental quantum algorithms, including Grover search and the quantum Fourier transform.
 
-4. **Operators and Tensor Products**  
-   Unitary and Hermitian operators, eigenvalues and eigenvectors, tensor products, and composite quantum systems.
+### Part II: Quantum Machine Learning Methods
 
-5. **Qubits, Gates and Measurement**  
-   Quantum states, single-qubit gates, rotations, measurement, and circuit-based computation.
+| Lecture | Topic |
+|---|---|
+| 9 | Classical Kernels and Feature Maps |
+| 10 | Quantum Kernel Methods |
+| 11 | Variational Quantum Algorithms |
+| 12 | Training Variational Quantum Circuits |
+| 13 | Quantum Neural Networks |
+| 14 | Expressivity and Inductive Bias |
 
-6. **Multi-Qubit Systems and Entanglement**  
-   Controlled operations, composite systems, Bell states, entanglement, and measurement correlations.
+We investigate how quantum circuits can be used for machine learning, how their parameters can be trained, and what determines their expressive power.
 
-7. **Quantum Interference and Search**  
-   Interference, Deutsch-Jozsa, Grover search, and amplitude amplification.
+We also examine practical challenges such as optimisation, shot noise and barren plateaus.
 
-8. **Quantum Algorithms for Data Analysis**  
-   The quantum Fourier transform, amplitude estimation, similarity estimation, and connections to machine learning.
+### Part III: Learning, Evaluation and Systems
 
-### Quantum Machine Learning Methods
+| Lecture | Topic |
+|---|---|
+| 15 | Foundations of Statistical Learning |
+| 16 | PAC Learning and Quantum Machine Learning |
+| 17 | Benchmarking Quantum Machine Learning |
+| 18 | Hybrid Quantum-Classical Systems |
 
-9. **Classical Kernels and Feature Maps**  
-   Support Vector Machines, feature spaces, kernel functions, and the classical kernel trick.
+We study generalisation, sample complexity, fair benchmarking and the computational resources required to execute QML workloads. A recurring question will be whether an observed improvement is meaningful once classical baselines, statistical uncertainty and computational costs are considered.
 
-10. **Quantum Kernel Methods**  
-    Quantum feature maps, quantum kernels, kernel estimation, QSVMs, and their limitations.
+### Part IV: Applications and Outlook
 
-11. **Variational Quantum Algorithms**  
-    Parameterised quantum circuits, ansätze, objective functions, and hybrid quantum-classical optimisation.
+| Lecture | Topic |
+|---|---|
+| 19 | Applications and Learning from Quantum Data |
+| 20 | The Future of Quantum Machine Learning |
 
-12. **Training Variational Quantum Circuits**  
-    Quantum gradients, the parameter-shift rule, optimisation, initialisation, shot noise, and trainability.
-
-13. **Quantum Neural Networks**  
-    Variational quantum classifiers, quantum layers, data re-uploading, and hybrid models.
-
-14. **Expressivity and Inductive Bias**  
-    Fourier interpretation of variational circuits, model expressivity, inductive bias, contextuality, and barren plateaus.
-
-### Learning, Evaluation and Systems
-
-15. **Foundations of Statistical Learning**  
-    Generalisation, empirical risk, hypothesis classes, model capacity, and training versus test performance.
-
-16. **PAC Learning and Quantum Machine Learning**  
-    PAC learning, sample complexity, quantum learning models, and theoretical notions of quantum learning advantage.
-
-17. **Benchmarking Quantum Machine Learning**  
-    Classical baselines, experimental design, reproducibility, statistical uncertainty, computational cost, and fair evaluation.
-
-18. **Hybrid Quantum-Classical Systems**  
-    Quantum-cloud execution, hybrid workflows, orchestration, queues, latency, shot budgets, noise, and resource management.
-
-### Applications and Outlook
-
-19. **Applications and Learning from Quantum Data**  
-    Scientific applications, learning quantum systems, tomography, shadow tomography, classical shadows, and observable prediction.
-
-20. **The Future of Quantum Machine Learning**  
-    NISQ and fault-tolerant quantum computing, scalability, data-access bottlenecks, open research questions, and possible routes towards useful QML.
-
+We conclude by examining scientific applications, quantum-data learning, tomography, classical shadows and open research questions. We also discuss the possible role of fault-tolerant quantum computing in future QML applications.
 
 ## Tutorials and practical work
 
-The lecture programme is complemented by **10 tutorials** and **10 computer laboratory sessions**.
-
-Tutorials focus primarily on mathematical reasoning, problem solving, discussion, and critical analysis. Computer laboratories focus on implementation and experimentation using Python, Jupyter and [PennyLane](https://pennylane.ai/).
-
-The exact scheduling of lectures, tutorials, and laboratory sessions will follow the University timetable.
-
+The module includes 10 tutorials and 10 computer laboratory sessions.
 
 ### Indicative tutorial activities
 
-Tutorial activities will include:
+Tutorials will cover:
 
-- Machine-learning, probability, and mathematical foundations
+- Mathematical foundations and probability
 - Complex linear algebra and quantum-state calculations
 - Quantum circuit analysis
 - Interference and quantum algorithms
 - Classical and quantum kernel methods
 - Variational optimisation and quantum gradients
-- Expressivity, Fourier analysis, and inductive bias
+- Expressivity and inductive bias
 - PAC learning and generalisation
-- Critical analysis of published QML benchmarks
+- Critical evaluation of published benchmarks
 - Research discussion and revision
 
+### Indicative computer laboratories
 
-### Indicative computer laboratory activities
+| Lab | Topic |
+|---|---|
+| 1 | Your First Quantum Program |
+| 2 | Linear Algebra for Quantum Computing |
+| 3 | Quantum Circuits and Entanglement |
+| 4 | Quantum Algorithms |
+| 5 | Classical SVM vs Quantum Kernel |
+| 6 | Training a Variational Quantum Circuit |
+| 7 | Quantum Neural Networks |
+| 8 | Generalisation and Model Capacity |
+| 9 | Benchmarking Quantum Machine Learning |
+| 10 | Hybrid Quantum-Classical Execution |
 
-The practical programme progressively develops the tools required to build and evaluate complete QML workflows:
+Most practical work will use local quantum simulators.
 
-1. **Your First Quantum Program**  
-   PennyLane, measurements, shots, and simple parameterised circuits.
+Educational access to Quandela's quantum-cloud platform is planned for suitable activities, subject to availability. This may provide opportunities to explore photonic quantum computing and hybrid workflows.
 
-2. **Linear Algebra for Quantum Computing**  
-   Complex vectors, operators, and tensor products in Python.
-
-3. **Quantum Circuits and Entanglement**  
-   Quantum gates, Bell states, measurements, and correlations.
-
-4. **Quantum Algorithms**  
-   Interference, search, and introductory quantum algorithms.
-
-5. **Classical SVM vs Quantum Kernel**  
-   Feature maps, kernel matrices, classical SVMs, and QSVMs.
-
-6. **Training a Variational Quantum Circuit**  
-   Parameterised circuits, quantum gradients, and hybrid optimisation.
-
-7. **Quantum Neural Networks**  
-   Variational quantum classifiers, data encoding, and data re-uploading.
-
-8. **Generalisation and Model Capacity**  
-   Learning curves, model expressivity, and generalisation experiments.
-
-9. **Benchmarking Quantum Machine Learning**  
-   Reproducible experiments and comparisons against credible classical baselines.
-
-10. **Hybrid Quantum-Classical Execution**  
-    Simulation, cloud execution, and experiments with quantum-computing platforms where appropriate.
-
-
-## Access to quantum computing platforms
-
-The module provides opportunities for students to gain exposure to contemporary quantum software and hardware ecosystems.
-
-Educational access to **Quandela's cloud platform** is planned for suitable practical activities, allowing selected experiments involving photonic quantum computing, quantum kernels, and hybrid workflows.
-
-Most development and experimentation will use simulation so that practical work does not depend on the availability of quantum hardware.
-
-The module also draws extensively on the [PennyLane](https://pennylane.ai/) ecosystem, including its quantum machine-learning demonstrations, documentation, and educational resources.
-
+The module also makes extensive use of the PennyLane ecosystem.
 
 ## Assessment
 
-The assessment structure is:
+The module has three assessment components:
 
-- **Class test: 20%**
-- **Programming project: 50%**
-- **Online examination: 30%**
+| Assessment | Weight |
+|---|---:|
+| Class Test | 20% |
+| Programming project | 50% |
+| Final online examination | 30% |
 
-The programming project requires students to develop and critically evaluate quantum machine-learning models against credible classical baselines.
+The foundations assessment evaluates mathematical and conceptual understanding.
 
-The emphasis is on **generalisation, reproducibility, fair benchmarking, and scientifically justified conclusions**, rather than simply obtaining high training accuracy.
+The programming project requires you to implement quantum machine-learning methods and compare them against credible classical baselines.
 
+You will be expected to consider generalisation, reproducibility, experimental design, statistical uncertainty and computational cost.
 
-## Teaching philosophy
+**A quantum model performing worse than a classical baseline is not necessarily a failed project.**
 
-This module takes a **critical and evidence-based approach to Quantum Machine Learning**.
+An experiment that is carefully designed, correctly implemented and critically evaluated can provide valuable scientific insight regardless of which model performs best. Official assessment details, deadlines and submission requirements will be communicated through Blackboard.
 
-Students will not be asked to assume that a quantum model is better simply because it uses a quantum computer. Instead, throughout the module we will ask questions such as:
+## A note on generative AI
 
-- What is an appropriate classical baseline?
-- Does the model generalise to unseen data?
-- Are the experimental comparisons fair?
-- What computational resources are required?
-- How many quantum-circuit executions or measurements are required?
-- Are data-loading and classical-processing costs included?
-- Is an observed improvement statistically meaningful?
-- Is the claimed advantage empirical, theoretical, or speculative?
-- Can another researcher reproduce the result?
+Generative AI can be a useful learning tool, but it is not an unquestionable source of truth. **You should be able to understand, reproduce and verify mathematical explanations, code and experimental conclusions obtained with AI assistance.**
 
-The objective is not to convince students that QML provides an advantage, but to give them the **mathematical, computational, and experimental tools needed to determine when, why, and whether it does**.
+Throughout the module, we will occasionally examine convincing but incorrect AI-style explanations and investigate why they fail. For assessed work, students must follow the specific AI-use rules provided in the relevant assessment brief.
 
+## One final principle
+
+Throughout CO7263, we will return to the same question:
+
+**Can quantum machine learning outperform classical machine learning?**
+
+Our objective is to develop the mathematical, computational and scientific tools needed to investigate that question rigorously.
+
+**Predict before observing. Explain before trusting. Benchmark before claiming advantage.**
 
 ## Further information
 
-Formal information concerning registration, timetabling, assessment deadlines, and University policies will be provided through the University of Leicester module catalogue and Blackboard.
+Formal information concerning registration, timetabling, assessment deadlines and University policies is available through the University of Leicester module catalogue and Blackboard.
 
-For academic enquiries about the module, please contact:
+For academic enquiries:
 
-**Dr Vincenzo De Maio**  
+**Dr. Vincenzo De Maio**  
 School of Computing and Mathematical Sciences  
 University of Leicester
